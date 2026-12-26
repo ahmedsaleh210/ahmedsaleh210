@@ -21,19 +21,21 @@
 <h3> 👨🏻‍💻  A Little Bit About Me and My Interests</h2>
 
  ```ruby
- class Ahmed < Person
-   def initialize
-     @name = 'Ahmed Saleh'
-     @age = 25
-     @work = [ 'Senior Flutter Developer', 'Software Engineer', 'AI Engineer ]
-     @education = [ 'Computer Science', 'Mansoura University' ]
-     @hobbies = ['Gym', 'Gaming', 'Chess', 'Problem Solving', 'TV Shows' ]
-   end
+class Ahmed < Person
+  attr_reader :name, :age, :work, :education, :hobbies
 
-   def current_location
-     'Mansoura, Egypt'
-   end
- end
+  def initialize
+    @name = 'Ahmed Saleh'
+    @age = 25
+    @work = ['Senior Flutter Developer', 'Software Engineer', 'AI Engineer']
+    @education = ['Computer Science', 'Mansoura University']
+    @hobbies = ['Gym', 'Gaming', 'Chess', 'Problem Solving', 'TV Shows']
+  end
+
+  def current_location
+    'Mansoura, Egypt'
+  end
+end
  ```
 
 # 💻 Tech Stack:
