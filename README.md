@@ -24,21 +24,14 @@
  class Ahmed < Person
    def initialize
      @name = 'Ahmed Saleh'
-     @age = 24
-     @work = [ 'Flutter Developer', 'Software Engineer' ]
+     @age = 25
+     @work = [ 'Senior Flutter Developer', 'Software Engineer', 'AI Engineer ]
      @education = [ 'Computer Science', 'Mansoura University' ]
      @hobbies = ['Gym', 'Gaming', 'Chess', 'Problem Solving', 'TV Shows' ]
    end
 
    def current_location
      'Mansoura, Egypt'
-   end
-
-   def currently
-     {
-       studying: [ 'Mobile App Development' ],
-       reading: [ 'Head First Design Patterns' ],
-      }
    end
  end
  ```
